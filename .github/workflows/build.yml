@@ -45,7 +45,7 @@ jobs:
         # ubuntu-18.04 and ubuntu-20.04.
         if: runner.os == 'Linux'
         run: |
-          sudo apt-get update && apt-get install -y bzr git mercurial subversion
+          sudo apt-get update && sudo apt-get install -y bzr git mercurial subversion
 
       - name: Install OS-level dependencies (Windows)
         if: runner.os == 'Windows'
